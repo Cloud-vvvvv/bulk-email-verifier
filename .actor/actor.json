@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "buildTag": "latest",
+  "dataset": "./dataset_schema.json",
+  "defaultRunOptions": {
+    "build": "latest",
+    "memoryMbytes": 256,
+    "timeoutSecs": 3600
+  },
+  "description": "Email verifier / email validator / bounce check for whole lists: syntax validation, domain existence, MX records with A/AAAA fallback, disposable-domain and role-based detection, free-provider flag, typo suggestions (gmial.com -> gmail.com), optional SPF/DMARC presence, a 0-100 score and valid/risky/invalid/unknown status per address. Honest scope: syntax+DNS verification only \u2014 no SMTP mailbox check, so it never claims a mailbox exists. Invalid-syntax rows are free.",
+  "dockerfile": "./Dockerfile",
+  "environmentVariables": {},
+  "input": "./input_schema.json",
+  "name": "bulk-email-verifier",
+  "title": "Bulk Email Verifier \u2014 Syntax, MX & Disposable Check (No SMTP)",
+  "version": "0.1",
+  "output": "./output_schema.json"
+}
